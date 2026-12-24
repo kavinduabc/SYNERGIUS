@@ -1,0 +1,6 @@
+@Synergius.Api_HostAddress = http://localhost:5192
+
+GET {{Synergius.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

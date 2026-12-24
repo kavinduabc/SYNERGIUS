@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Synergius.Api/Synergius.Api.csproj" />
+  <Project Path="Synergius.Tests/Synergius.Tests.csproj" />
+</Solution>
