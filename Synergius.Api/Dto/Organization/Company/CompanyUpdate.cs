@@ -2,6 +2,7 @@
 
 public class CompanyUpdate
 {
+    public Guid Id { get; set; }
     public required string Name { get; set; }
     public required string LegalName { get; set; }
     public required string RegistrationNo { get; set; }
