@@ -1,11 +1,14 @@
 using Microsoft.EntityFrameworkCore;
 
 using Synergius.Api.Model;
+using Synergius.Api.Service;
+using Synergius.Api.Service.ServiceImpl;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
+builder.Services.AddScoped<ICompanyService, CompanyServiceI>();
 
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
     ?? throw new InvalidOperationException(
