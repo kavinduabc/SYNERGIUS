@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:5192/api/Team
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"departmentId\": \"019b1234-5678-7000-8000-123456789001\",\r
+
+    \    \"leadEmployeeId\": \"019b1234-5678-7000-8000-123456789002\",\r
+
+    \    \"name\": \"Software Development Team\"\r
+
+    }"
+order: 1000

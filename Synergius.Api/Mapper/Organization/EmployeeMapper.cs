@@ -22,7 +22,7 @@ public static class EmployeeMapper
             Email = employee.Email,
             JobTitle = employee.JobTitle,
             Phone = employee.Phone,
-            HireDate = employee.HireDate,
+            HireDate = DateOnly.FromDateTime(employee.HireDate),
             CreatedAt = employee.CreatedAt,
             CreatedBy = employee.CreatedBy,
             UpdatedAt = employee.UpdatedAt,
@@ -48,7 +48,7 @@ public static class EmployeeMapper
             Email = employeeCreate.Email,
             JobTitle = employeeCreate.JobTitle,
             Phone = employeeCreate.Phone,
-            HireDate = employeeCreate.HireDate,
+            HireDate = employeeCreate.HireDate.ToDateTime(TimeOnly.MinValue),
         };
     }
 
@@ -68,7 +68,7 @@ public static class EmployeeMapper
             Email = employeeUpdate.Email,
             JobTitle = employeeUpdate.JobTitle,
             Phone = employeeUpdate.Phone,
-            HireDate = employeeUpdate.HireDate,
+            HireDate = employeeUpdate.HireDate.ToDateTime(TimeOnly.MinValue),
         };
     }
 }

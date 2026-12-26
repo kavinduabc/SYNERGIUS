@@ -18,5 +18,5 @@ public class Employee : BaseEntity
     public string Email {get; set;}
     public string JobTitle {get; set;}
     public string Phone {get; set;}
-    public DateOnly HireDate {get; set;}
+    public DateTime HireDate {get; set;}
 }

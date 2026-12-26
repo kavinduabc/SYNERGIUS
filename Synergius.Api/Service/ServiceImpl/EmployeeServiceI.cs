@@ -50,7 +50,7 @@ public sealed class EmployeeServiceI(AppDbContext dbContext) : IEmployeeService
         employee.Email = request.Email;
         employee.JobTitle = request.JobTitle;
         employee.Phone = request.Phone;
-        employee.HireDate = request.HireDate;
+        employee.HireDate = request.HireDate.ToDateTime(TimeOnly.MinValue);
         employee.UpdatedAt = DateTime.UtcNow;
         await dbContext.SaveChangesAsync(cancellationToken);
         return employee.ToEmployeeRead();
