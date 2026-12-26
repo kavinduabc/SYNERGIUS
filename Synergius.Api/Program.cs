@@ -9,6 +9,10 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 builder.Services.AddScoped<ICompanyService, CompanyServiceI>();
+builder.Services.AddScoped<IBranchService, BranchServiceI>();
+builder.Services.AddScoped<IDepartmentService, DepartmentServiceI>();
+builder.Services.AddScoped<IEmployeeService, EmployeeServiceI>();
+builder.Services.AddScoped<ITeamService, TeamServiceI>();
 
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
     ?? throw new InvalidOperationException(
