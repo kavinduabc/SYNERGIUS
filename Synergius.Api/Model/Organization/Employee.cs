@@ -1,6 +1,7 @@
 
 
 using Synergius.Api.Models;
+using Synergius.Api.Model.IdentityAndAccess;
 
 namespace Synergius.Api.Model.Organization;
 
@@ -19,4 +20,5 @@ public class Employee : BaseEntity
     public string JobTitle {get; set;}
     public string Phone {get; set;}
     public DateTime HireDate {get; set;}
+    public User? User { get; set; }
 }

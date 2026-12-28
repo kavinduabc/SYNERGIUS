@@ -7,7 +7,7 @@
 .env
 
 build-check
-
+buildcheck
 
 # User-specific files
 *.rsuser
